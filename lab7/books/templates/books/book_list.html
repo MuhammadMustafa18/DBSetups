@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Records</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        table { border-collapse: collapse; width: 60%; margin-top: 20px; }
+        th, td { border: 1px solid #555; padding: 8px; text-align: left; }
+        th { background: #ddd; }
+    </style>
+</head>
+<body>
+    <h2>Add Book</h2>
+    <form method="POST">
+        <!-- CSRF is added to stop cross site request forgery attacks, required in all post forms of django -->
+        {% csrf_token %} 
+        <label>ISBN:</label>
+        <input type="text" name="isbn" required><br><br>
+        <label>Title:</label>
+        <input type="text" name="title" required><br><br>
+        <label>Author:</label>
+        <input type="text" name="author" required><br><br>
+        <button type="submit">Add Book</button>
+    </form>
+
+    <h2>Book Records</h2>
+    <table>
+        <tr>
+            <th>ISBN_NO</th>
+            <th>Title</th>
+            <th>Author</th>
+        </tr>
+        {% for book in books %}
+        <tr>
+            <td>{{ book.isbn_no }}</td>
+            <td>{{ book.title }}</td>
+            <td>{{ book.author }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="3">No records found</td></tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

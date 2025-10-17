@@ -1,0 +1,73 @@
+# =======================
+# Operating system files
+# =======================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# =======================
+# Python
+# =======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.sqlite3
+env/
+venv/
+ENV/
+.venv/
+.idea/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# =======================
+# PHP
+# =======================
+vendor/
+composer.lock
+*.phar
+*.cache
+*.tmp
+*.bak
+*.swp
+*.sessions
+*.log
+
+# =======================
+# Java
+# =======================
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+target/
+bin/
+build/
+out/
+*.log
+*.tmp
+*.swp
+
+# =======================
+# IDE / editor specific
+# =======================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# =======================
+# Other
+# =======================
+*.zip
+*.tar.gz
+*.rar
+*.7z
